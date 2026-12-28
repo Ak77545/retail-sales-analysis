@@ -1,0 +1,20 @@
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary SQL session files
+*.session.sql
+
+# Environment and credentials
+.env
+.env.*
+my.cnf
+my.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
